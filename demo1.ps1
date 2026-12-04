@@ -96,7 +96,7 @@ function Show-Hacked {
         Write-At $startX ($startY + $i) $art[$i] ([ConsoleColor]::Green)
         Pause-Ms 100
     }
-    Pause-Ms 5000
+    Pause-Ms 2000
 
     $w = [Console]::WindowWidth
     $h = [Console]::WindowHeight
@@ -158,7 +158,7 @@ Show-Hacked
 Type-Line "That's pretty cool right?" 42
 [Console]::Clear()
 
-Type-Line "I just executed a command on this computer in under 3 seconds." 34
+Type-Line "I just executed a whole script on this computer in under 10 seconds." 34
 [Console]::WriteLine()
 Type-Line "That's cool in this demo. But if this was a malicious USB, within those 3 seconds, it could've installed:" 25
 
@@ -166,13 +166,13 @@ Type-Line "That's cool in this demo. But if this was a malicious USB, within tho
 Show-GlitchList
 [Console]::WriteLine()
 [Console]::WriteLine()
-Type-Line "Or... you know....... it could just format your C:\ drive....." 35
+Type-Line "Or... you know....... I could just format your C:\ drive....." 35
 Pause-Ms 1000
 [Console]::Clear()
 
 Type-Line "And I don't just have the ability to type here or install something." 32
 [Console]::WriteLine()
-Type-Line "I can also open a page in your browser." 38
+Type-Line "I can also open a page in your browser for example." 38
 
 Pause-Ms 700
 try {
@@ -196,7 +196,7 @@ try {
 
 Pause-Ms 4000
 try {
-    [void]$ws.AppActivate("IR / BadUSB Security Demonstration")
+    [void]$ws.AppActivate("BadUSB Security Demonstration")
 } catch {}
 
 [Console]::Clear()
